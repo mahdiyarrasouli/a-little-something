@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100f12">
+<title>For Anahita — Happy Birthday</title>
+<style>
+:root{--bg:#100f12;--gold:#d8bd86;--cream:#f5efe3;--muted:#b8afa1;--line:rgba(216,189,134,.25)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#28221c 0%,#151317 42%,#0d0c0f 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(#e4c98f .7px,transparent .7px);background-size:37px 37px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+.glow{position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(100px);opacity:.12;pointer-events:none;background:#c49a5a;top:25%;left:calc(50% - 170px)}
+main{position:relative;z-index:1}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 22px}
+.hero-inner{max-width:760px;animation:rise 1.2s ease both}
+.eyebrow{font:11px/1.5 Arial,sans-serif;letter-spacing:.36em;text-transform:uppercase;color:var(--gold)}
+.rule{width:54px;height:1px;background:var(--gold);margin:25px auto}
+h1{font-size:clamp(50px,10vw,100px);font-weight:400;line-height:.98;letter-spacing:-.055em;margin:0;color:#f7f0e4}
+h1 span{display:block;font-style:italic;color:var(--gold);font-size:.78em;margin-top:12px;letter-spacing:-.04em}
+.intro{max-width:520px;margin:28px auto 34px;color:#c9c0b3;font-size:clamp(16px,2.3vw,19px);line-height:1.85}
+button{border:1px solid rgba(216,189,134,.65);background:transparent;color:var(--cream);padding:15px 25px;font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:.3s}
+button:hover{background:var(--gold);color:#17130e;box-shadow:0 0 35px #d8bd8630}
+.small-note{font:10px Arial,sans-serif;letter-spacing:.16em;color:#8f877c;margin-top:18px}
+section.letter{max-width:760px;margin:0 auto;padding:90px 24px 120px;opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+section.letter.visible{opacity:1;transform:none}
+.letter-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.012));padding:clamp(28px,6vw,62px);position:relative}
+.letter-card:before,.letter-card:after{content:"✦";position:absolute;color:var(--gold);font-size:14px}
+.letter-card:before{top:18px;left:20px}.letter-card:after{bottom:18px;right:20px}
+h2{font-size:clamp(30px,5vw,46px);font-weight:400;text-align:center;margin:12px 0 30px}
+h2 em{color:var(--gold);font-weight:400}
+.letter p{font-size:17px;line-height:2;color:#d6cfc3;margin:0 0 19px}
+.signature{color:var(--gold)!important;font-style:italic;font-size:24px!important;margin-top:34px!important}
+.footer{text-align:center;padding:0 20px 55px;color:#857d72;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.spark{position:fixed;pointer-events:none;width:3px;height:3px;background:#f3dca9;border-radius:50%;box-shadow:0 0 12px 3px #d8bd8660;animation:twinkle 3s infinite ease-in-out}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.5)}}
+@media(max-width:520px){.letter p{font-size:16px}.hero{min-height:92svh}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<main>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">A little something, just for you</div>
+      <div class="rule"></div>
+      <h1>Happy Birthday<span>Anahita</span></h1>
+      <p class="intro">Some people make ordinary days feel a little brighter, simply by being themselves. Today, that light deserves to be celebrated.</p>
+      <button id="openLetter" type="button">Open your little letter&nbsp; ✦</button>
+      <div class="small-note">MADE WITH WARMTH, JUST FOR YOU</div>
+    </div>
+  </header>
+
+  <section class="letter" id="letter" aria-live="polite">
+    <div class="letter-card">
+      <div class="eyebrow" style="text-align:center">To Anahita</div>
+      <h2>A wish for <em>you</em></h2>
+      <p>Happy birthday, Anahita! I hope today brings you the kind of happiness that stays with you long after the candles have gone out.</p>
+      <p>I hope this new chapter is gentle with you. I hope it brings you exciting little surprises, beautiful memories, reasons to laugh until your cheeks hurt, and people who make you feel appreciated exactly as you are.</p>
+      <p>Never forget how much the little things about you can mean to the people around you. Your presence, your way of seeing the world, and the moments you share can make an ordinary day feel special.</p>
+      <p>May you find courage for the things you dream about, patience for the things that take time, and plenty of reasons to be proud of how far you’ve come. You deserve good things—not just today, but in all the days ahead.</p>
+      <p>Thank you for being you. I’m really glad our paths crossed, and I hope the year ahead gives you countless moments worth remembering.</p>
+      <p class="signature">Wishing you the loveliest birthday,<br>With warmth,<br><span style="font-style:normal;letter-spacing:.08em;font-size:16px;display:inline-block;margin-top:8px">Mahdiyar</span> ♡</p>
+    </div>
+  </section>
+  <footer class="footer">A small page for a special day · Anahita</footer>
+</main>
+<script>
+const button=document.getElementById('openLetter');
+const letter=document.getElementById('letter');
+button.addEventListener('click',()=>{
+  letter.classList.add('visible');
+  button.textContent='Your letter is waiting below ↓';
+  letter.scrollIntoView({behavior:'smooth',block:'start'});
+  button.disabled=true;
+});
+for(let i=0;i<34;i++){
+  const s=document.createElement('i');s.className='spark';
+  s.style.left=(Math.random()*100)+'%';s.style.top=(Math.random()*100)+'%';
+  s.style.animationDelay=(Math.random()*3)+'s';s.style.opacity=Math.random()*.7;
+  document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
